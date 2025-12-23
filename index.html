@@ -27,10 +27,7 @@ nav a:hover{color:#00eaff}
 
 /* SECTIONS */
 section{padding:70px 20px}
-section h2{text-align:center;font-size:2rem;margin-bottom:30px;color:#00eaff}
-
-/* HOME */
-#home{text-align:center;line-height:1.6}
+section h2{text-align:center;font-size:2rem;margin-bottom:40px;color:#00eaff}
 
 /* ABOUT */
 .about-box{
@@ -70,28 +67,32 @@ section h2{text-align:center;font-size:2rem;margin-bottom:30px;color:#00eaff}
     display:flex;
     flex-wrap:wrap;
     justify-content:center;
-    gap:30px;
+    gap:35px;
 }
+
 .project-card{
-    width:350px;
+    width:360px;
     background:#11111f;
-    border-radius:15px;
+    border-radius:18px;
     overflow:hidden;
     box-shadow:0 0 20px rgba(0,255,255,.3);
-    transition:.3s;
+    transition:.4s;
+    display:flex;
+    flex-direction:column;
 }
 .project-card:hover{
-    transform:scale(1.03);
-    box-shadow:0 0 40px rgba(0,255,255,.6);
+    transform:translateY(-10px) scale(1.02);
+    box-shadow:0 0 45px rgba(0,255,255,.6);
 }
+
 .project-image,.slider img{
     width:100%;
-    height:200px;
+    height:210px;
     object-fit:cover;
 }
 
 /* SLIDER */
-.slider{position:relative;height:200px;overflow:hidden}
+.slider{position:relative;height:210px;overflow:hidden}
 .slider img{
     position:absolute;
     inset:0;
@@ -100,25 +101,41 @@ section h2{text-align:center;font-size:2rem;margin-bottom:30px;color:#00eaff}
 }
 .slider img.active{opacity:1}
 
-.project-content{padding:20px}
-.project-content h3{color:#00eaff;margin-bottom:15px}
+/* CONTENT */
+.project-content{
+    padding:20px;
+}
+.project-content h3{
+    color:#00eaff;
+    margin-bottom:12px;
+}
+.project-content p{
+    font-size:.95rem;
+    line-height:1.5;
+    margin-bottom:15px;
+}
+
 .project-button{
-    display:inline-block;
-    padding:10px 20px;
-    background:#00eaff;
+    align-self:flex-start;
+    padding:10px 22px;
+    background:linear-gradient(135deg,#00eaff,#0ff);
     color:#11111f;
-    border-radius:8px;
+    border-radius:25px;
     font-weight:bold;
     text-decoration:none;
+    transition:.3s;
 }
-.project-button:hover{background:#0ff}
+.project-button:hover{
+    background:#0ff;
+    transform:translateY(-2px);
+}
 
 /* FOOTER */
 footer{
     text-align:center;
     padding:30px;
     background:#11111f;
-    margin-top:50px;
+    margin-top:60px;
 }
 footer a{color:#00eaff}
 </style>
@@ -137,13 +154,11 @@ footer a{color:#00eaff}
 </nav>
 </header>
 
-<!-- HOME -->
 <section id="home">
 <h2>Welcome to My Portfolio</h2>
 <p>I am a Computer Science graduate passionate about Web Development and creating professional digital solutions.</p>
 </section>
 
-<!-- ABOUT -->
 <section id="about">
 <h2>About Me</h2>
 <div class="about-box">
@@ -155,79 +170,81 @@ I enjoy creating clean UI designs, solving problems, and continuously learning n
 </div>
 </section>
 
-<!-- SERVICES -->
 <section id="services">
 <h2>Services</h2>
 <div class="services-container">
-
-<div class="service-card">
-<h3>Web Development</h3>
-<p>Building responsive and dynamic websites using modern web technologies.</p>
-</div>
-
-<div class="service-card">
-<h3>PHP & MySQL Systems</h3>
-<p>Developing full backend systems with dashboards and databases.</p>
-</div>
-
-<div class="service-card">
-<h3>UI / UX Design</h3>
-<p>Creating clean, user-friendly, and modern interfaces.</p>
-</div>
-
-<div class="service-card">
-<h3>Website Maintenance</h3>
-<p>Fixing bugs, optimizing performance, and updating websites.</p>
-</div>
-
+<div class="service-card"><h3>Web Development</h3><p>Responsive & dynamic websites.</p></div>
+<div class="service-card"><h3>PHP & MySQL</h3><p>Backend systems & dashboards.</p></div>
+<div class="service-card"><h3>UI / UX Design</h3><p>Modern & clean interfaces.</p></div>
+<div class="service-card"><h3>Maintenance</h3><p>Fixing & improving websites.</p></div>
 </div>
 </section>
 
-<!-- PROJECTS -->
 <section id="projects">
 <h2>Projects</h2>
 <div class="projects-container">
 
+<!-- Company -->
 <div class="project-card">
 <img src="companywebsite.png" class="project-image">
 <div class="project-content">
 <h3>Company Website</h3>
-<p>Professional business website.</p>
+<p>A professional company website built using HTML, CSS, and PHP.</p>
 <a href="#" class="project-button">View Project</a>
 </div>
 </div>
 
+<!-- MedTrack -->
 <div class="project-card">
 <img src="medtrack.png" class="project-image">
 <div class="project-content">
 <h3>MedTrack – AI Medical System</h3>
-<p>AI-powered medical system.</p>
+<p>An intelligent system to modernize medical records.</p>
 <a href="#" class="project-button">View Project</a>
 </div>
 </div>
 
+<!-- Restaurant -->
 <div class="project-card">
 <div class="slider">
 <img src="restaurant1.png" class="active">
-<img src="rest2.png">
+<img src="resta2.png">
 <img src="rest3.png">
+<img src="rest4.png">
+<img src="rest5.png">
+<img src="rest6.png">
+<img src="rest7.png">
+<img src="rest8.png">
+<img src="rest9.png">
+<img src="rest10.png">
 </div>
 <div class="project-content">
 <h3>Restaurant Ordering System</h3>
-<p>Complete ordering & admin system.</p>
+<p>
+Motivated and detail-oriented Junior Web Developer with hands-on experience building full dynamic web applications using PHP, MySQL, HTML, CSS, and JavaScript. Successfully developed a complete restaurant ordering system including a full admin dashboard, cart system, and order management workflow.
+</p>
 <a href="#" class="project-button">View Project</a>
 </div>
 </div>
 
+<!-- Doctor Booking -->
 <div class="project-card">
 <div class="slider">
 <img src="drbook/drbook1.png" class="active">
 <img src="drbook/drbook2.png">
 <img src="drbook/drbook3.png">
+<img src="drbook/drbook4.png">
+<img src="drbook/drbook5.png">
+<img src="drbook/drbook6.png">
+<img src="drbook/drbook7.png">
+<img src="drbook/drbook8.png">
+<img src="drbook/drbook9.png">
 </div>
 <div class="project-content">
 <h3>Doctor Booking System</h3>
-<p>Online medical booking platform.</p>
+<p>
+Online platform for booking and managing medical appointments using PHP, MySQL, HTML, CSS & Bootstrap.
+</p>
 <a href="#" class="project-button">View Project</a>
 </div>
 </div>
