@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sara Portfolio</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#0a0a1a;color:#eee;scroll-behavior:smooth}
+
+/* HEADER */
+header{
+    background:#11111f;
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 0 20px rgba(0,255,255,.2);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+header h1{color:#00eaff}
+nav a{color:#eee;margin-left:20px;text-decoration:none;font-weight:bold}
+nav a:hover{color:#00eaff}
+
+/* SECTIONS */
+section{padding:70px 20px}
+section h2{text-align:center;font-size:2rem;margin-bottom:30px;color:#00eaff}
+
+/* HOME */
+#home{text-align:center;line-height:1.6}
+
+/* ABOUT */
+.about-box{
+    max-width:900px;
+    margin:auto;
+    background:#11111f;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 0 25px rgba(0,255,255,.3);
+    text-align:center;
+}
+
+/* SERVICES */
+.services-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+}
+.service-card{
+    width:300px;
+    background:#11111f;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 0 25px rgba(0,255,255,.3);
+    text-align:center;
+    transition:.3s;
+}
+.service-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 40px rgba(0,255,255,.6);
+}
+.service-card h3{color:#00eaff;margin-bottom:15px}
+
+/* PROJECTS */
+.projects-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+}
+.project-card{
+    width:350px;
+    background:#11111f;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 0 20px rgba(0,255,255,.3);
+    transition:.3s;
+}
+.project-card:hover{
+    transform:scale(1.03);
+    box-shadow:0 0 40px rgba(0,255,255,.6);
+}
+.project-image,.slider img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+/* SLIDER */
+.slider{position:relative;height:200px;overflow:hidden}
+.slider img{
+    position:absolute;
+    inset:0;
+    opacity:0;
+    transition:1s;
+}
+.slider img.active{opacity:1}
+
+.project-content{padding:20px}
+.project-content h3{color:#00eaff;margin-bottom:15px}
+.project-button{
+    display:inline-block;
+    padding:10px 20px;
+    background:#00eaff;
+    color:#11111f;
+    border-radius:8px;
+    font-weight:bold;
+    text-decoration:none;
+}
+.project-button:hover{background:#0ff}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:30px;
+    background:#11111f;
+    margin-top:50px;
+}
+footer a{color:#00eaff}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Sara – Web Developer</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#projects">Projects</a>
+<a href="contact.php">Contact</a>
+</nav>
+</header>
+
+<!-- HOME -->
+<section id="home">
+<h2>Welcome to My Portfolio</h2>
+<p>I am a Computer Science graduate passionate about Web Development and creating professional digital solutions.</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Me</h2>
+<div class="about-box">
+<p>
+Motivated and detail-oriented Junior Web Developer with hands-on experience building
+dynamic web applications using <strong>PHP, MySQL, HTML, CSS, JavaScript & Bootstrap</strong>.
+I enjoy creating clean UI designs, solving problems, and continuously learning new technologies.
+</p>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h2>Services</h2>
+<div class="services-container">
+
+<div class="service-card">
+<h3>Web Development</h3>
+<p>Building responsive and dynamic websites using modern web technologies.</p>
+</div>
+
+<div class="service-card">
+<h3>PHP & MySQL Systems</h3>
+<p>Developing full backend systems with dashboards and databases.</p>
+</div>
+
+<div class="service-card">
+<h3>UI / UX Design</h3>
+<p>Creating clean, user-friendly, and modern interfaces.</p>
+</div>
+
+<div class="service-card">
+<h3>Website Maintenance</h3>
+<p>Fixing bugs, optimizing performance, and updating websites.</p>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2>Projects</h2>
+<div class="projects-container">
+
+<div class="project-card">
+<img src="companywebsite.png" class="project-image">
+<div class="project-content">
+<h3>Company Website</h3>
+<p>Professional business website.</p>
+<a href="#" class="project-button">View Project</a>
+</div>
+</div>
+
+<div class="project-card">
+<img src="medtrack.png" class="project-image">
+<div class="project-content">
+<h3>MedTrack – AI Medical System</h3>
+<p>AI-powered medical system.</p>
+<a href="#" class="project-button">View Project</a>
+</div>
+</div>
+
+<div class="project-card">
+<div class="slider">
+<img src="restaurant1.png" class="active">
+<img src="rest2.png">
+<img src="rest3.png">
+</div>
+<div class="project-content">
+<h3>Restaurant Ordering System</h3>
+<p>Complete ordering & admin system.</p>
+<a href="#" class="project-button">View Project</a>
+</div>
+</div>
+
+<div class="project-card">
+<div class="slider">
+<img src="drbook/drbook1.png" class="active">
+<img src="drbook/drbook2.png">
+<img src="drbook/drbook3.png">
+</div>
+<div class="project-content">
+<h3>Doctor Booking System</h3>
+<p>Online medical booking platform.</p>
+<a href="#" class="project-button">View Project</a>
+</div>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>&copy; 2025 Sara – Web Developer</p>
+<p>Email: <a href="mailto:saraisml1234@gmail.com">saraisml1234@gmail.com</a></p>
+</footer>
+
+<script>
+document.querySelectorAll('.slider').forEach(slider=>{
+let imgs=slider.querySelectorAll('img');
+let i=0;
+setInterval(()=>{
+imgs[i].classList.remove('active');
+i=(i+1)%imgs.length;
+imgs[i].classList.add('active');
+},3000);
+});
+</script>
+
+</body>
+</html>
